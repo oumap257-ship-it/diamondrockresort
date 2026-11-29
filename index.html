@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10251f">
+  <meta name="description" content="Diamond Rock Resort & Guest House in Kakamega along Webuye Road. Comfortable accommodation, restaurant, conference facilities, WiFi and ample parking.">
+  <title>Diamond Rock Resort & Guest House | Kakamega</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--forest:#10251f;--forest2:#19372e;--gold:#d5ad62;--cream:#f7f4ed;--ink:#202923;--muted:#68736d;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+    a{text-decoration:none;color:inherit}
+    img{display:block;width:100%;object-fit:cover}
+    .topbar{background:#0a1915;color:#e9e4d9;font-size:13px;padding:9px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .topbar a{color:#f0d59e}
+    header{position:sticky;top:0;z-index:20;background:rgba(16,37,31,.97);backdrop-filter:blur(12px);color:#fff;box-shadow:0 4px 20px #0002}
+    .nav{max-width:1200px;margin:auto;padding:14px 5%;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;min-width:220px}
+    .brand-mark{width:43px;height:43px;display:grid;place-items:center;border:1px solid var(--gold);transform:rotate(45deg);border-radius:8px}
+    .brand-mark svg{width:26px;height:26px;transform:rotate(-45deg)}
+    .brand-name{font-family:"Playfair Display",serif;font-size:18px;line-height:1.1}
+    .brand-name small{display:block;font:10px "DM Sans",sans-serif;letter-spacing:2px;color:var(--gold);margin-top:5px}
+    nav{display:flex;align-items:center;gap:23px;font-size:13px;color:#f4f2ec}
+    nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:4px;padding:12px 18px;font-weight:700;font-size:13px;transition:.2s}
+    .nav-cta,.btn-gold{background:var(--gold);color:#17231d}
+    .nav-cta:hover,.btn-gold:hover{background:#e7c985;transform:translateY(-2px)}
+    .menu-btn{display:none;background:none;border:1px solid #ffffff55;color:white;padding:8px 11px;border-radius:4px;font-size:20px}
+    .hero{min-height:650px;display:flex;align-items:center;position:relative;color:#fff;background:linear-gradient(90deg,rgba(7,22,17,.88),rgba(7,22,17,.54) 55%,rgba(7,22,17,.16)),url("images/resort-exterior.jpg") center/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:100px;background:linear-gradient(transparent,#10251f)}
+    .hero-inner{position:relative;z-index:1;max-width:1200px;width:100%;margin:auto;padding:90px 5% 120px}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif;font-weight:600}
+    h1{font-size:clamp(43px,6.5vw,76px);line-height:1.08;max-width:760px;margin:20px 0}
+    .hero p{max-width:570px;color:#e5e9e5;font-size:17px}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn-outline{border:1px solid #ffffffa8;color:white}
+    .btn-outline:hover{background:#ffffff18}
+    .quickfacts{position:relative;z-index:3;max-width:1100px;margin:-45px auto 0;padding:0 20px}
+    .facts-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;box-shadow:0 12px 40px #17271d18;border-radius:7px;overflow:hidden}
+    .fact{padding:25px 18px;text-align:center;border-right:1px solid #e9e5dc}
+    .fact:last-child{border:0}.fact strong{display:block;font-family:"Playfair Display",serif;font-size:19px;color:var(--forest)}
+    .fact span{font-size:12px;color:var(--muted)}
+    section{padding:90px 5%}
+    .container{max-width:1120px;margin:auto}
+    .section-head{text-align:center;max-width:680px;margin:0 auto 45px}
+    .section-head h2{font-size:clamp(32px,4vw,46px);color:var(--forest);line-height:1.15;margin:12px 0}
+    .section-head p{color:var(--muted)}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .intro-photo{position:relative}
+    .intro-photo img{height:490px;border-radius:5px}
+    .photo-tag{position:absolute;bottom:22px;left:-18px;background:var(--gold);padding:18px 24px;color:var(--forest);font-family:"Playfair Display",serif;font-size:18px;box-shadow:0 8px 24px #0002}
+    .intro-copy h2{font-size:42px;color:var(--forest);line-height:1.15;margin:13px 0 18px}
+    .intro-copy p{color:var(--muted);margin-bottom:15px}
+    .checklist{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:24px 0}
+    .check{font-size:14px;font-weight:600}.check:before{content:"◆";color:var(--gold);font-size:11px;margin-right:9px}
+    .services{background:var(--cream)}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .service{background:#fff;padding:29px 25px;border-radius:5px;border-bottom:3px solid transparent;transition:.25s}
+    .service:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 12px 30px #17271d12}
+    .service-icon{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#f5eddd;color:#8b682a;font-size:22px;margin-bottom:18px}
+    .service h3{font-size:22px;color:var(--forest);margin-bottom:8px}
+    .service p{font-size:14px;color:var(--muted)}
+    .rooms-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}
+    .rooms-grid img{height:430px;border-radius:5px}
+    .rooms-copy h2{font-size:40px;color:var(--forest);margin:12px 0}
+    .rooms-copy p{color:var(--muted);margin-bottom:18px}
+    .note{font-size:12px;color:#7b817c;margin-top:13px}
+    .dining{background:var(--forest);color:#fff}
+    .dining .section-head h2{color:#fff}.dining .section-head p{color:#c4d0c9}
+    .dining-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .dining-grid img{height:330px;border-radius:5px}
+    .dining-copy{display:flex;flex-direction:column;justify-content:center;padding:15px 20px}
+    .dining-copy h3{font-size:31px;color:#fff;margin:10px 0}
+    .dining-copy p{color:#c5d0ca}
+    .conference-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .conference-grid img{height:400px;border-radius:5px}
+    .conference-grid h2{font-size:40px;color:var(--forest);line-height:1.15;margin:12px 0}
+    .conference-grid p{color:var(--muted);margin-bottom:15px}
+    .gallery{background:var(--cream)}
+    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:12px}
+    .gallery-grid a{overflow:hidden;border-radius:4px;position:relative;background:#ddd}
+    .gallery-grid a:first-child{grid-column:span 2;grid-row:span 2}
+    .gallery-grid a:nth-child(5){grid-column:span 2}
+    .gallery-grid img{height:100%;transition:transform .45s}
+    .gallery-grid a:hover img{transform:scale(1.06)}
+    .gallery-grid a:after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#0006);opacity:0;transition:.2s}
+    .gallery-grid a:hover:after{opacity:1}
+    .cta-band{background:linear-gradient(110deg,#19372e,#10251f);color:#fff;padding:65px 5%}
+    .cta-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .cta-inner h2{font-size:35px;margin:8px 0}.cta-inner p{color:#d1dbd5}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}
+    .contact-copy h2{font-size:40px;color:var(--forest);margin:10px 0}
+    .contact-copy p{color:var(--muted);margin-bottom:20px}
+    .contact-item{display:flex;gap:13px;margin:18px 0;align-items:flex-start}
+    .contact-item b{display:block;color:var(--forest)}
+    .contact-item span{font-size:14px;color:var(--muted)}
+    .contact-card{background:var(--cream);padding:30px;border-radius:6px}
+    .contact-card h3{font-size:25px;color:var(--forest);margin-bottom:10px}
+    .contact-card p{color:var(--muted);font-size:14px;margin-bottom:20px}
+    .contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .btn-green{background:#1f7650;color:#fff}.btn-green:hover{background:#155d3e}
+    .btn-dark{background:var(--forest);color:#fff}
+    footer{background:#091813;color:#d6ded9;padding:45px 5% 20px}
+    .footer-grid{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}
+    footer h3{color:#fff;font-size:20px;margin-bottom:13px}
+    footer p,footer a{font-size:13px;color:#b8c5bd}
+    footer a:hover{color:var(--gold)}
+    .footer-links{display:grid;gap:8px}
+    .copyright{max-width:1120px;margin:30px auto 0;padding-top:18px;border-top:1px solid #ffffff20;font-size:12px;color:#87978e;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .float-wa{position:fixed;right:20px;bottom:20px;z-index:30;background:#20b968;color:#fff;border-radius:50px;padding:14px 19px;font-size:13px;font-weight:700;box-shadow:0 7px 25px #0003}
+    .float-wa:hover{transform:translateY(-3px)}
+    @media(max-width:850px){nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--forest);padding:18px 5%;flex-direction:column;align-items:flex-start;gap:16px}nav.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}.intro-grid,.rooms-grid,.conference-grid,.contact-grid{grid-template-columns:1fr}.intro-photo img{height:360px}.service-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}.dining-grid{grid-template-columns:1fr}.dining-copy{padding:10px 0}.cta-inner{display:block}.cta-inner .btn{margin-top:20px}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.topbar{justify-content:center;text-align:center}.nav{padding:12px 5%}.brand-name{font-size:16px}.hero{min-height:590px}.hero-inner{padding-top:75px}.hero p{font-size:15px}.facts-grid{grid-template-columns:repeat(2,1fr)}.fact:nth-child(2){border-right:0}.fact:nth-child(-n+2){border-bottom:1px solid #e9e5dc}section{padding:65px 5%}.intro-copy h2,.rooms-copy h2,.conference-grid h2,.contact-copy h2{font-size:34px}.service-grid{grid-template-columns:1fr}.checklist{grid-template-columns:1fr}.gallery-grid{grid-auto-rows:125px;gap:8px}.gallery-grid a:first-child{grid-column:span 2;grid-row:span 2}.gallery-grid a:nth-child(5){grid-column:span 2}.dining-grid img{height:250px}.conference-grid img,.rooms-grid img{height:300px}.footer-grid{grid-template-columns:1fr}.float-wa{right:12px;bottom:12px;padding:12px 15px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>✦ Your comfortable stay in Kakamega</span>
+    <span>Call us: <a href="tel:+254725380684">0725 380 684</a> &nbsp; | &nbsp; <a href="https://wa.me/254725380684">WhatsApp</a></span>
+  </div>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home" aria-label="Diamond Rock Resort home">
+        <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none" stroke="#d5ad62" stroke-width="1.7"><path d="M16 2 29 11 16 30 3 11 16 2Z"/><path d="m3 11 26 0M10 11l6 19 6-19M10 11l6-9 6 9"/></svg></span>
+        <span class="brand-name">DIAMOND ROCK<small>RESORT &amp; GUEST HOUSE</small></span>
+      </a>
+      <nav id="mainNav">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Facilities</a><a href="#stay">Accommodation</a><a href="#dining">Restaurant</a><a href="#conference">Conferences</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/254725380684?text=Hello%20Diamond%20Rock%20Resort%2C%20I%20would%20like%20to%20make%20an%20enquiry.">ENQUIRE NOW ↗</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">Welcome to Diamond Rock</div>
+        <h1>A relaxing stay.<br>A memorable experience.</h1>
+        <p>Discover a welcoming place to stay, dine, meet and unwind in Kakamega. Enjoy comfortable guest accommodation, restaurant services, conference facilities, WiFi and convenient on-site parking.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://wa.me/254725380684?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay%20at%20Diamond%20Rock%20Resort.">ENQUIRE / BOOK ON WHATSAPP ↗</a>
+          <a class="btn btn-outline" href="#explore">EXPLORE THE RESORT</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="quickfacts" id="explore">
+      <div class="facts-grid">
+        <div class="fact"><strong>Comfortable Stay</strong><span>Guest house accommodation</span></div>
+        <div class="fact"><strong>Restaurant</strong><span>Dining and refreshments</span></div>
+        <div class="fact"><strong>Conference</strong><span>Meetings and events</span></div>
+        <div class="fact"><strong>Free WiFi</strong><span>Stay connected</span></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container intro-grid">
+        <div class="intro-photo">
+          <img src="images/main-entrance.jpg" alt="Welcoming entrance at Diamond Rock Resort and Guest House">
+          <div class="photo-tag">Welcome. Relax. Enjoy.</div>
+        </div>
+        <div class="intro-copy">
+          <div class="eyebrow">A place to feel at ease</div>
+          <h2>Hospitality with comfort at heart.</h2>
+          <p>Welcome to Diamond Rock Resort &amp; Guest House, conveniently located in Kakamega along Webuye Road. Whether you are visiting for business, a meeting, a meal or a restful stay, our facilities bring key hospitality services together in one welcoming setting.</p>
+          <p>From guest accommodation and restaurant facilities to conference spaces and convenient parking, Diamond Rock is a practical destination for individuals, families, groups and business visitors.</p>
+          <div class="checklist">
+            <div class="check">Guest accommodation</div><div class="check">Restaurant facilities</div>
+            <div class="check">Conference hall</div><div class="check">WiFi connectivity</div>
+            <div class="check">On-site parking</div><div class="check">Outside catering</div>
+          </div>
+          <a class="btn btn-gold" href="#contact">GET IN TOUCH ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Everything in one destination</div><h2>Facilities &amp; Services</h2><p>Thoughtful spaces and convenient services for your stay, dining experience, meetings and special occasions.</p></div>
+        <div class="service-grid">
+          <article class="service"><div class="service-icon">⌂</div><h3>Guest Accommodation</h3><p>Rest in a welcoming guest-house environment, with comfortable rooms for visitors looking for a convenient place to stay in Kakamega.</p></article>
+          <article class="service"><div class="service-icon">♨</div><h3>Restaurant</h3><p>Enjoy the convenience of on-site restaurant facilities for meals, refreshments and relaxed dining.</p></article>
+          <article class="service"><div class="service-icon">▤</div><h3>Conference Facilities</h3><p>A dedicated meeting and conference space for workshops, business meetings, training sessions and group gatherings.</p></article>
+          <article class="service"><div class="service-icon">◉</div><h3>WiFi Connectivity</h3><p>Stay connected while visiting, working, meeting or relaxing at the resort.</p></article>
+          <article class="service"><div class="service-icon">▱</div><h3>Ample Parking</h3><p>Convenient on-site parking space for guests, diners, conference attendees and visitors.</p></article>
+          <article class="service"><div class="service-icon">✧</div><h3>Outside Catering</h3><p>Ask our team about catering arrangements for functions and events beyond the resort.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stay">
+      <div class="container rooms-grid">
+        <img src="images/guest-room.jpg" alt="Guest room at Diamond Rock Resort and Guest House">
+        <div class="rooms-copy">
+          <div class="eyebrow">Rest and recharge</div>
+          <h2>Your Kakamega home away from home.</h2>
+          <p>After a busy day of travel, work or meetings, settle into a comfortable guest-house setting. Diamond Rock offers accommodation for visitors who want a convenient base in Kakamega.</p>
+          <p>Contact the team directly to enquire about room availability, rates, check-in arrangements and the best option for your visit.</p>
+          <a class="btn btn-gold" href="https://wa.me/254725380684?text=Hello%20Diamond%20Rock%2C%20please%20share%20your%20room%20availability%20and%20rates.">ASK ABOUT ROOMS ↗</a>
+          <div class="note">Room types, rates and availability are confirmed directly by the resort.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dining" id="dining">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Good food, welcoming atmosphere</div><h2>Make time for a great meal.</h2><p>Enjoy the convenience of restaurant facilities during your visit to Diamond Rock.</p></div>
+        <div class="dining-grid">
+          <img src="images/restaurant-interior.jpg" alt="Restaurant dining area with tables and seating">
+          <div class="dining-copy"><div class="eyebrow">The Diamond Rock Restaurant</div><h3>Come together over food.</h3><p>Whether you are stopping by for a meal, meeting friends or arranging refreshments for a group, our restaurant is part of the welcoming Diamond Rock experience.</p><p>For menu details, group dining and current service information, get in touch with our team.</p><a class="btn btn-gold" style="align-self:flex-start;margin-top:18px" href="https://wa.me/254725380684?text=Hello%2C%20please%20share%20your%20restaurant%20menu%20and%20dining%20information.">ENQUIRE ABOUT DINING ↗</a></div>
+          <div class="dining-copy"><div class="eyebrow">A taste of the experience</div><h3>Grilled favourites.</h3><p>Our resort imagery showcases outdoor grilling. Contact the restaurant for current menu options, availability and group arrangements.</p></div>
+          <img src="images/nyama-choma-grill.jpg" alt="Meat grilling over charcoal at the resort">
+        </div>
+      </div>
+    </section>
+
+    <section id="conference">
+      <div class="container conference-grid">
+        <div>
+          <div class="eyebrow">Bring people together</div>
+          <h2>A dedicated space for meetings &amp; events.</h2>
+          <p>Plan your next meeting, workshop, training session or group event at Diamond Rock Resort &amp; Guest House. The conference hall is arranged with tables and seating to support a focused, organised gathering.</p>
+          <p>Speak with our team about hall availability, seating arrangements, refreshments, catering and event requirements.</p>
+          <a class="btn btn-gold" href="https://wa.me/254725380684?text=Hello%20Diamond%20Rock%2C%20I%20would%20like%20to%20enquire%20about%20booking%20the%20conference%20hall.">ENQUIRE ABOUT THE HALL ↗</a>
+        </div>
+        <img src="images/conference-hall.jpg" alt="Conference hall set up with tables and chairs">
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">A glimpse of Diamond Rock</div><h2>Explore our spaces.</h2><p>Take a look at the resort, restaurant, conference space and guest accommodation.</p></div>
+        <div class="gallery-grid">
+          <a href="images/resort-exterior.jpg" target="_blank" aria-label="View resort exterior"><img src="images/resort-exterior.jpg" alt="Diamond Rock Resort exterior"></a>
+          <a href="images/parking-compound.jpg" target="_blank" aria-label="View parking compound"><img src="images/parking-compound.jpg" alt="Resort parking compound"></a>
+          <a href="images/restaurant-entrance.jpg" target="_blank" aria-label="View restaurant entrance"><img src="images/restaurant-entrance.jpg" alt="Restaurant entrance"></a>
+          <a href="images/resort-gate.jpg" target="_blank" aria-label="View resort gate"><img src="images/resort-gate.jpg" alt="Diamond Rock Resort entrance gate"></a>
+          <a href="images/reception-entrance.jpg" target="_blank" aria-label="View reception entrance"><img src="images/reception-entrance.jpg" alt="Reception and restaurant entrance"></a>
+          <a href="images/guest-room.jpg" target="_blank" aria-label="View guest room"><img src="images/guest-room.jpg" alt="Guest room"></a>
+          <a href="images/conference-hall.jpg" target="_blank" aria-label="View conference hall"><img src="images/conference-hall.jpg" alt="Conference hall"></a>
+          <a href="images/restaurant-interior.jpg" target="_blank" aria-label="View restaurant interior"><img src="images/restaurant-interior.jpg" alt="Restaurant interior"></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div class="cta-inner"><div><div class="eyebrow">Planning a visit?</div><h2>Let’s make your stay a good one.</h2><p>Contact Diamond Rock directly for bookings, rates, conference enquiries and restaurant information.</p></div><a class="btn btn-gold" href="https://wa.me/254725380684?text=Hello%20Diamond%20Rock%20Resort%2C%20I%20would%20like%20to%20make%20an%20enquiry.">CHAT WITH OUR TEAM ↗</a></div>
+    </div>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><div class="eyebrow">We are here to help</div><h2>Get in touch.</h2><p>Have a question about accommodation, restaurant services, conference facilities or an upcoming visit? Call or WhatsApp our team.</p>
+          <div class="contact-item"><div class="service-icon">☎</div><div><b>Call us</b><span><a href="tel:+254725380684">0725 380 684</a></span></div></div>
+          <div class="contact-item"><div class="service-icon">⌖</div><div><b>Find us</b><span>Kakamega, along Webuye Road, Kenya</span></div></div>
+          <div class="contact-item"><div class="service-icon">◷</div><div><b>Enquiries</b><span>Contact us directly for current availability and service information.</span></div></div>
+        </div>
+        <div class="contact-card"><h3>How can we assist you?</h3><p>Choose the most convenient way to reach Diamond Rock Resort &amp; Guest House. Our team can help with your enquiry.</p>
+          <div class="contact-actions"><a class="btn btn-green" href="https://wa.me/254725380684?text=Hello%20Diamond%20Rock%20Resort%2C%20I%20would%20like%20to%20make%20an%20enquiry.">✆ WhatsApp Us</a><a class="btn btn-dark" href="tel:+254725380684">☎ Call 0725 380 684</a></div>
+          <p style="margin-top:24px">You can also open the map to get directions to our Kakamega location.</p>
+          <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=Diamond+Rock+Resort+and+Guest+House+Kakamega+Webuye+Road" target="_blank" rel="noopener">OPEN GOOGLE MAPS ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><div class="brand" style="margin-bottom:18px"><span class="brand-mark"><svg viewBox="0 0 32 32" fill="none" stroke="#d5ad62" stroke-width="1.7"><path d="M16 2 29 11 16 30 3 11 16 2Z"/><path d="m3 11 26 0M10 11l6 19 6-19M10 11l6-9 6 9"/></svg></span><span class="brand-name">DIAMOND ROCK<small>RESORT &amp; GUEST HOUSE</small></span></div><p>A welcoming destination for accommodation, dining, conferences and gatherings in Kakamega along Webuye Road.</p></div>
+      <div><h3>Explore</h3><div class="footer-links"><a href="#about">About us</a><a href="#services">Facilities &amp; services</a><a href="#stay">Accommodation</a><a href="#dining">Restaurant</a><a href="#conference">Conference facilities</a><a href="#gallery">Photo gallery</a></div></div>
+      <div><h3>Contact</h3><div class="footer-links"><a href="tel:+254725380684">0725 380 684</a><a href="https://wa.me/254725380684">WhatsApp us</a><span>Kakamega, Webuye Road, Kenya</span><a href="https://www.google.com/maps/search/?api=1&query=Diamond+Rock+Resort+and+Guest+House+Kakamega+Webuye+Road" target="_blank" rel="noopener">Get directions ↗</a></div></div>
+    </div>
+    <div class="copyright"><span>© <span id="year"></span> Diamond Rock Resort &amp; Guest House. All rights reserved.</span><span>Hospitality • Comfort • Convenience</span></div>
+  </footer>
+  <a class="float-wa" href="https://wa.me/254725380684?text=Hello%20Diamond%20Rock%20Resort%2C%20I%20need%20some%20information." aria-label="Chat with Diamond Rock on WhatsApp">✆ WhatsApp</a>
+  <script>
+    const menuBtn=document.getElementById('menuBtn');
+    const mainNav=document.getElementById('mainNav');
+    menuBtn.addEventListener('click',()=>{mainNav.classList.toggle('open');menuBtn.textContent=mainNav.classList.contains('open')?'✕':'☰';});
+    mainNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{mainNav.classList.remove('open');menuBtn.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
